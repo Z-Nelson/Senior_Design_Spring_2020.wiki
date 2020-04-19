@@ -11,13 +11,19 @@ The DAQ is not configured.  Steps to fix:
 1. Ensure that the DAQ is connected and powered
 2. Open the block diagram
 3. Double click to the DAQ Assistant in the Airflow loop
+
 ![](images/error-201003-1.png)
+
 4. In the DAQ Assistant window, right click Flow Meter 3 and click "Change Physical Channel..."
+
 ![](images/error-201003-2.png)
+
 5. Choose the channel matching the Current Physical Channel(s)
+
 ![](images/error-201003-3.png)
 6. Repeat steps 4 and 5 for each other channel, then select "OK"
 7. Do the same for the DAQ Assistant in the plenum fan loop
+
 ![](images/error-201003-4.png)
 
 
