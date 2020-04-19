@@ -1,5 +1,3 @@
-# Volumetric Air Flow Sensing:
-
 ## Hardware:
 
 - 1 DAQ

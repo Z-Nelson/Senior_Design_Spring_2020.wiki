@@ -1,5 +1,3 @@
-# Lights, Motors & Circulation Fans:
-
 ## Hardware:
 
 - 1 Arduino Mega 2560 R3

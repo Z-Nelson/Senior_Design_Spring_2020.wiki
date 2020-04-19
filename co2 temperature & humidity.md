@@ -1,5 +1,3 @@
-# CO2, Temperature, and Humidity Sensing:
-
 ## Hardware:
 
 - Arduino Uno

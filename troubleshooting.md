@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Error -1073807343 occurred at Property Node
 
 One or both of the arduinos are not configured.  Make sure the usb is connected and that the VISA names are declared properly.  The COM ports will vary with each computer.  You may connect the arduinos one at a time, and use the dropdown menu in labview to determine which COM to use.  
