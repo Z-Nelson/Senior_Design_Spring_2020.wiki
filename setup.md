@@ -2,6 +2,8 @@
 
 ## Installation
 
+1. Download the "everything" folder.
+
 ## Setup and Procedure
 1. Ensure all valves start in the closed position on the physical apparatus.
 2. Plug in usb to computer, and ensure DAQ & Arduinos are powered on.
