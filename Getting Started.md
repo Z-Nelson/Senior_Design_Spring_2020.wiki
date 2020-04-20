@@ -47,7 +47,36 @@
 
 8. Save the VI.
 
-### Configure the Arduinos
+### 3. Configure the Arduinos (only needs to be done once per computer)
 
 1. On the apparatus, unplug the Arduino Uno from the USB hub.
-2. On the front panel,
+2. On the front panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM# options. If not, click refresh and ensure the Arduino Mega is plugged in.
+
+![](images/megaConfigure.png)
+
+3. Click on the COM# option that is neither COM5 nor COM6.
+4. Plug the Arduino Uno back into the USB hub.
+5. On the front panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM# options now. If not, click refresh and ensure both Arduinos are plugged in.
+6. Click on the COM# option that was not previously shown.
+
+![](images/unoConfigure.png)
+
+7. The Arduinos have been configured. The COM# for each Arduino will not change as long as you use the same computer, so make a note of which COM# to use for the next time you open the VI.
+
+### 4. Run the VI
+
+1. Ensure all valves are closed.
+2. Be sure the devices have been configured correctly.
+3. Plug in the Apparatus to an outlet.
+4. On the Front Panel of the VI, click on "Airflow", "plenum fan", "co2 & temp" and "motors" switches so that they are green.
+
+![](images/continueSwitches.png)
+
+5. Click on the "Run" arrow, located in the top left of the Front Panel. You should hear a click from the apparatus as the motors lock up for a second.
+
+![](images/run.png)
+
+### 5. Try Out Components
+
+1. Circulation Fans and Lights
+2.
