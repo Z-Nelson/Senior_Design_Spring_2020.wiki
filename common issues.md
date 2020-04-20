@@ -21,11 +21,11 @@ The DAQ is not configured.  Steps to fix:
 5. Choose the channel matching the Current Physical Channel(s)
 
 ![](images/error-201003-3.png)
+
 6. Repeat steps 4 and 5 for each other channel, then select "OK"
 7. Do the same for the DAQ Assistant in the plenum fan loop
 
 ![](images/error-201003-4.png)
-
 
 ## Error -224606 Internal Software Error in MIO
 
@@ -35,4 +35,4 @@ This is a timing error.  Data is still in the buffer when trying to acquire new 
 
 ## Motors not moving:
 
-Check that the grounds are connected to the arduino mega.  If one is not, the motor will make a distinct buzzing noise while powered, and will be locked.
+Check that the grounds are connected to the Arduino Mega.  If one is not, the motor will make a distinct buzzing noise while powered, and will be locked.
