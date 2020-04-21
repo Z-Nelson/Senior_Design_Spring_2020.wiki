@@ -1,4 +1,4 @@
-## A single VI:
+# The Main VI
 
 ![](images/everything.png)
 
