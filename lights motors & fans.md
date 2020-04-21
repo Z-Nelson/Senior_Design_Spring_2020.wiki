@@ -13,7 +13,7 @@ LabVIEW checks the buffer for a "ready to receive" byte from Arduino.  When rece
 
 The string sent from LabVIEW breaks down as follows:
 - a confirmation "!" character.
-- 5 digit integers for each motor #1-10, with left padding of any needed 0's.
+- 5 digit integers for each motor #1-10, with left padding of any needed 0's. The controls used on the Front Panel are normalized for the gate and needle valves.
 - a single 0 or 1 for all circulation fans.
 - a 0 or 1 for each relay.
 

@@ -7,13 +7,15 @@
 
 ![](images/massFlowSensors.png)
 
-LabVIEW continuously reads 3 voltages from the airflow sensors.  Each voltage is passed through an equation to calculate the CFM.  The average of the most recent 5 CFM readings from each sensor are displayed.
+LabVIEW continuously reads 3 voltages from the airflow sensors.  Each voltage reading is passed through an equation to calculate the CFM.  The average of the most recent 5 CFM readings from each sensor are displayed.
 
 ### The sub-vi:
 
-Averages the last 5 readings
+Averages the last 5 voltage readings
 
 ![](images/avg5Terms_sub.png)
+
+<div style="page-break-after: always;"></div>
 
 ### Formulas:
 
