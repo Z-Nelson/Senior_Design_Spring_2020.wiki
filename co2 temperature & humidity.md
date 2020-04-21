@@ -1,8 +1,8 @@
 ## Hardware:
 
-- Arduino Uno
-- 8-channel multiplexer
-- 6 Grove - CO2 & Temperature & Humidity Sensors for Arduino - SCD30 (https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html)
+- Arduino Uno (1)
+- 8-channel multiplexer (1)
+- Grove - CO2 & Temperature & Humidity Sensors for Arduino - SCD30 (https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html) (6)
 
 ## How the vi Works:
 

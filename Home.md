@@ -1,12 +1,10 @@
-# Welcome to the Senior_Design_Spring_2020 wiki!
-
 Here there are pages for setup, troubleshooting & understanding each function better.
 
-## A single vi:
+## A single VI:
 
 ![](images/everything.png)
 
-### How the vi Works:
+### How the VI Works:
 
 This vi contains 4 simultaneously executed while loops, each performing a major function of the apparatus.  These 4 main functions are:
 

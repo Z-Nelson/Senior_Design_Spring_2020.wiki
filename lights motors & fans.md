@@ -1,9 +1,9 @@
 ## Hardware:
 
-- 1 Arduino Mega 2560 R3
-- 10 TB6600 Stepper Motor Drivers
-- 10 4-Wire NEMA 17 Stepper Motors
-- 4 Relays
+- Arduino Mega 2560 R3 (1)
+- TB6600 Stepper Motor Drivers (10)
+- 4-Wire NEMA 17 Stepper Motors (10)
+- Relays (4)
 
 ## How the vi Works:
 

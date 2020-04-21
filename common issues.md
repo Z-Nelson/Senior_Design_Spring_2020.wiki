@@ -1,6 +1,20 @@
 ## Error -1073807343 occurred at Property Node
 
-One or both of the arduinos are not configured.  Make sure the usb is connected and that the VISA names are declared properly.  The COM ports will vary with each computer.  You may connect the arduinos one at a time, and use the dropdown menu in labview to determine which COM to use.  
+One or both of the Arduinos are not configured. Steps to fix:
+
+1. On the apparatus, unplug the Arduino Uno from the USB hub.
+2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click refresh and ensure the Arduino Mega is plugged in.
+
+![](images/megaConfigure.png)
+
+3. Click on the COM option that is neither COM5 nor COM6.
+4. Plug the Arduino Uno back into the USB hub.
+5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM options now.
+6. Click on the COM option that was not previously shown.
+
+![](images/unoConfigure.png)
+
+7. The Arduinos have been configured. The COM for each Arduino will not change as long as you use the same computer, so make a note of which COM to use for the next time you open the VI.
 
 ![](images/error-1073807343.png)
 
@@ -8,24 +22,28 @@ One or both of the arduinos are not configured.  Make sure the usb is connected 
 
 The DAQ is not configured.  Steps to fix:
 
-1. Ensure that the DAQ is connected and powered
-2. Open the block diagram
-3. Double click to the DAQ Assistant in the Airflow loop
+1. Plug in the usb on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.
+2. Open the block diagram.
+3. Double click to the DAQ Assistant in the Airflow loop. The DAQ Assistant window will open.
 
 ![](images/error-201003-1.png)
 
-4. In the DAQ Assistant window, right click Flow Meter 3 and click "Change Physical Channel..."
+4. In the DAQ Assistant window, right click Flow Meter 3 and click "Change Physical Channel...".
 
 ![](images/error-201003-2.png)
 
-5. Choose the channel matching the Current Physical Channel(s)
+<div style="page-break-after: always;"></div>
+
+5. Click the appropriate channel, then click "OK". For Flow Meter 3, choose channel "ai3".
 
 ![](images/error-201003-3.png)
 
-6. Repeat steps 4 and 5 for each other channel, then select "OK"
-7. Do the same for the DAQ Assistant in the plenum fan loop
+6. Repeat steps 4 and 5 for the other flow meters.  Flow Meter 2 and Flow Meter 1 channels are "ai2". and "ai1", respectively. Once done, click "OK" in the DAQ Assistant window. This will rebuild the DAQ Assistant.
+7. Repeat steps 5-7 for the DAQ Assistant in the plenum fan loop.  The channel to switch to is "ao0".
 
 ![](images/error-201003-4.png)
+
+8. Save the VI.
 
 ## Error -224606 Internal Software Error in MIO
 

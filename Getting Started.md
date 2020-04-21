@@ -11,6 +11,8 @@
 
 ***
 
+<div style="page-break-after: always;"></div>
+
 ## Using the Apparatus
 
 ### 1. Open the VI
@@ -19,14 +21,15 @@
 
 ![](images/everythingLocation.png)
 
-2. From there, open the "everything.vi".  LabVIEW will start up, and the VI should show the following front panel.  This VI can be used to test that each component in the apparatus is working.
+2. From there, open the "everything.vi".  LabVIEW will start up, and the VI should show the following Front Panel.  This VI can be used to test that each component in the apparatus is working.
 
 ![](images/frontPanelStartup.png)
+
+<div style="page-break-after: always;"></div>
 
 ### 2. Configure the DAQ (only needs to be done once per computer)
 
 1. Plug in the usb on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.
-
 2. Open the block diagram.
 3. Double click to the DAQ Assistant in the Airflow loop. The DAQ Assistant window will open.
 
@@ -35,6 +38,8 @@
 4. In the DAQ Assistant window, right click Flow Meter 3 and click "Change Physical Channel...".
 
 ![](images/error-201003-2.png)
+
+<div style="page-break-after: always;"></div>
 
 5. Click the appropriate channel, then click "OK". For Flow Meter 3, choose channel "ai3".
 
@@ -47,36 +52,50 @@
 
 8. Save the VI.
 
+<div style="page-break-after: always;"></div>
+
 ### 3. Configure the Arduinos (only needs to be done once per computer)
 
 1. On the apparatus, unplug the Arduino Uno from the USB hub.
-2. On the front panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM# options. If not, click refresh and ensure the Arduino Mega is plugged in.
+2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click refresh and ensure the Arduino Mega is plugged in.
 
 ![](images/megaConfigure.png)
 
-3. Click on the COM# option that is neither COM5 nor COM6.
+3. Click on the COM option that is neither COM5 nor COM6.
 4. Plug the Arduino Uno back into the USB hub.
-5. On the front panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM# options now. If not, click refresh and ensure both Arduinos are plugged in.
-6. Click on the COM# option that was not previously shown.
+5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM options now.
+6. Click on the COM option that was not previously shown.
 
 ![](images/unoConfigure.png)
 
-7. The Arduinos have been configured. The COM# for each Arduino will not change as long as you use the same computer, so make a note of which COM# to use for the next time you open the VI.
+7. The Arduinos have been configured. The COM for each Arduino will not change as long as you use the same computer, so make a note of which COM to use for the next time you open the VI.
 
 ### 4. Run the VI
 
 1. Ensure all valves are closed.
-2. Be sure the devices have been configured correctly.
-3. Plug in the Apparatus to an outlet.
-4. On the Front Panel of the VI, click on "Airflow", "plenum fan", "co2 & temp" and "motors" switches so that they are green.
-
-![](images/continueSwitches.png)
-
-5. Click on the "Run" arrow, located in the top left of the Front Panel. You should hear a click from the apparatus as the motors lock up for a second.
+2. Plug in the Apparatus to an outlet.
+3. Click on the "Run" arrow, located in the top left of the Front Panel. You should hear a click from the apparatus as the motors lock up for a second.
 
 ![](images/run.png)
 
-### 5. Try Out Components
+<div style="page-break-after: always;"></div>
 
-1. Circulation Fans and Lights
-2.
+### 5. Try the Controls
+
+![](images/functions.png)
+
+#### Plenum Fan:
+
+Enter 0-100 to control the fan's power.
+
+#### Lights & Circulation Fans:
+
+Change between 0 or 1. 0 is off, 1 is on.
+
+#### Motors:
+
+Enter 0-100 to control the % the valves are open. 0 is closed, 100 is fully open.
+
+### 6. Stopping the VI
+
+To stop the VI, click on the STOP button on the Front Panel.
