@@ -19,7 +19,7 @@ LabVIEW checks the buffer for incoming bytes.  The first 2 bytes received determ
 
 ![](images/appendDataFile.png)
 
-### Indicator:
+### Indicators:
 
 ![](images/co2subvi.png)
 

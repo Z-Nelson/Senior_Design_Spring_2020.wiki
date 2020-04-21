@@ -12,3 +12,5 @@ This vi contains 4 simultaneously executed while loops, each performing a major 
 - Control of the lights, circulation fans, and valves
 - Sensor readings of the CO2, temperature, and humidity in each zone, inlet, outlet, and main return
 - Control of the plenum fan
+
+![](images/singleVi.png)
