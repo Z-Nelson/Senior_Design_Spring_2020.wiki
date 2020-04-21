@@ -7,9 +7,22 @@
 
 ## How the vi Works:
 
-![](images/co2Read.gif)
+![](images/co2.png)
 
 LabVIEW checks the buffer for incoming bytes.  The first 2 bytes received determine the indicator it will be shown in.  It displays each reading in a separate indicator.  The data is timestamped and appended to a plain text file.
+
+### Create New File:
+
+![](images/createDataFile.png)
+
+### Append File:
+
+![](images/appendDataFile.png)
+
+### Indicator:
+
+![](images/co2subvi.png)
+
 
 ## Example:
 
