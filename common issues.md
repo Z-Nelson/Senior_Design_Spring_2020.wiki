@@ -1,3 +1,5 @@
+# Common Issues
+
 ## Error -1073807343 occurred at Property Node
 
 One or both of the Arduinos are not configured. Steps to fix:
