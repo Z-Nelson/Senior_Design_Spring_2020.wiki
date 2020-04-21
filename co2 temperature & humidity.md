@@ -15,6 +15,8 @@ LabVIEW checks the buffer for incoming bytes.  The first 2 bytes received determ
 
 ![](images/createDataFile.png)
 
+<div style="page-break-after: always;"></div>
+
 ### Append File:
 
 ![](images/appendDataFile.png)

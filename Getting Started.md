@@ -11,8 +11,6 @@
 
 ***
 
-<div style="page-break-after: always;"></div>
-
 ## Using the Apparatus
 
 ### 1. Open the VI
@@ -21,11 +19,9 @@
 
 ![](images/everythingLocation.png)
 
-2. From there, open the "everything.vi".  LabVIEW will start up, and the VI should show the following Front Panel.  This VI can be used to test that each component in the apparatus is working.
+2. From there, open the "everything.vi".  LabVIEW will start up, and the VI should show the following Front Panel.
 
 ![](images/frontPanelStartup.png)
-
-<div style="page-break-after: always;"></div>
 
 ### 2. Configure the DAQ (only needs to be done once per computer)
 
@@ -39,7 +35,6 @@
 
 ![](images/error-201003-2.png)
 
-<div style="page-break-after: always;"></div>
 
 5. Click the appropriate channel, then click "OK". For Flow Meter 3, choose channel "ai3".
 
@@ -64,6 +59,9 @@
 3. Click on the COM option that is neither COM5 nor COM6.
 4. Plug the Arduino Uno back into the USB hub.
 5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM options now.
+
+<div style="page-break-after: always;"></div>
+
 6. Click on the COM option that was not previously shown.
 
 ![](images/unoConfigure.png)

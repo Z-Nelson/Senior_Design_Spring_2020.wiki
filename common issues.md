@@ -12,6 +12,9 @@ One or both of the Arduinos are not configured. Steps to fix:
 3. Click on the COM option that is neither COM5 nor COM6.
 4. Plug the Arduino Uno back into the USB hub.
 5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM options now.
+
+<div style="page-break-after: always;"></div>
+
 6. Click on the COM option that was not previously shown.
 
 ![](images/unoConfigure.png)
@@ -20,12 +23,15 @@ One or both of the Arduinos are not configured. Steps to fix:
 
 ![](images/error-1073807343.png)
 
+<div style="page-break-after: always;"></div>
+
 ## Error -201003 occurred at DAQmx Create Channel
 
 The DAQ is not configured.  Steps to fix:
 
 1. Plug in the usb on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.
 2. Open the block diagram.
+
 3. Double click to the DAQ Assistant in the Airflow loop. The DAQ Assistant window will open.
 
 ![](images/error-201003-1.png)
@@ -46,6 +52,8 @@ The DAQ is not configured.  Steps to fix:
 ![](images/error-201003-4.png)
 
 8. Save the VI.
+
+<div style="page-break-after: always;"></div>
 
 ## Error -224606 Internal Software Error in MIO
 
