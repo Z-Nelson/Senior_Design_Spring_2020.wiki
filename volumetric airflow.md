@@ -1,11 +1,12 @@
-# Volumetric Airflow Sensors
+<div class='markdown-body' style="font-size:14px; font-family:Cambria;">
+# <font color='#75540F'>Volumetric Airflow Sensors</font>
 
-## Hardware:
+## <font color='#2FBF70'>Hardware:</font>
 
 - DAQ USB-6001 (1)
 - Airflow sensors (3)
 
-## How the vi Works:
+## <font color='#2FBF70'>How the vi Works:</font>
 
 ![](images/massFlowSensors.png)
 
@@ -21,14 +22,12 @@ LabVIEW continuously reads 3 voltages from the airflow sensors.  Each voltage re
 
 Formulas can be edited by double clicking on their icon.  The current ones used are based on previous calibration experiments.
 
-#### Formula:
+#### Formula 1, 2 & 3 respectively:
 
 ![](images/formula.png)
 
-#### Formula2:
-
 ![](images/formula2.png)
 
-#### Formula3:
-
 ![](images/formula3.png)
+
+</div>

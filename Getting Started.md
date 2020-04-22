@@ -1,8 +1,9 @@
-# Getting Started
+<div class='markdown-body' style="font-size:14px; font-family:Cambria;">
+# <font color='#75540F'>Getting Started</font>
 
 ***
 
-## Installation
+## <font color='#2FBF70'>Installation</font>
 
 - Install LabVIEW on your computer.  For instructions on this, go to [http://www.ni.com/tutorial/13413/en/](http://www.ni.com/tutorial/13413/en/).
 - Go to the GitHub Repository found at [https://github.com/TerryMcGinnis01/Senior_Design_Spring_2020](https://github.com/TerryMcGinnis01/Senior_Design_Spring_2020).  Here, click "Clone or download" and then click "Download ZIP".  Extract the Compressed Folder to a desired location. You can also look at the Wiki on the Repository as another resource for using this apparatus.
@@ -11,7 +12,9 @@
 
 ***
 
-## Using the Apparatus
+<div style="page-break-after: always;"></div>
+
+## <font color='#2FBF70'>Using the Apparatus</font>
 
 ### 1. Open the VI
 
@@ -35,6 +38,7 @@
 
 ![](images/error-201003-2.png)
 
+<div style="page-break-after: always;"></div>
 
 5. Click the appropriate channel, then click "OK". For Flow Meter 3, choose channel "ai3".
 
@@ -97,3 +101,4 @@ Enter 0-100 to control the % the valves are open. 0 is closed, 100 is fully open
 ### 6. Stopping the VI
 
 To stop the VI, click on the STOP button on the Front Panel.
+</div>
