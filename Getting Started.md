@@ -1,8 +1,9 @@
-# Getting Started
+<div class='markdown-body' style="font-size:14px; font-family:Cambria;">
+# <font color='#75540F'>Getting Started</font>
 
 ***
 
-## Installation
+## <font color='#2FBF70'>Installation</font>
 
 - Install LabVIEW on your computer.  For instructions on this, go to [http://www.ni.com/tutorial/13413/en/](http://www.ni.com/tutorial/13413/en/).
 - Go to the GitHub Repository found at [https://github.com/TerryMcGinnis01/dcvZoningApparatusLabVIEW](https://github.com/TerryMcGinnis01/dcvZoningApparatusLabVIEW).  Here, click "Clone or download" and then click "Download ZIP".  Extract the Compressed Folder to a desired location. You can also look at the Wiki on the Repository as another resource for using this apparatus.
@@ -13,7 +14,7 @@
 
 <div style="page-break-after: always;"></div>
 
-## Using the Apparatus
+## <font color='#2FBF70'>Using the Apparatus</font>
 
 ### 1. Open the VI
 
@@ -21,13 +22,13 @@
 
 ![](images/everythingLocation.png)
 
-2. From there, open the "everything.vi".  LabVIEW will start up, and the VI should show the following Front Panel.
+2. From there, open the "everything.vi".  LabVIEW will open the file, and the VI should show the following Front Panel.
 
 ![](images/frontPanelStartup.png)
 
 ### 2. Configure the DAQ (only needs to be done once per computer)
 
-1. Plug in the usb on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.
+1. Plug in the USB on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device that can be seen by looking at the devices on the back panel of the apparatus.
 2. Open the block diagram.
 3. Double click to the DAQ Assistant in the Airflow loop. The DAQ Assistant window will open.
 
@@ -54,14 +55,17 @@
 
 ### 3. Configure the Arduinos (only needs to be done once per computer)
 
-1. On the apparatus, unplug the Arduino Uno from the USB hub.
-2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click refresh and ensure the Arduino Mega is plugged in.
+1. Unplug the USB going to the Arduino Uno from the 4-port USB hub located on the back panel of the apparatus. Leave the Arduino Mega plugged in.
+
+![](images/usbHub.png)
+
+2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click the "Refresh" option located under the COM options on the LabVIEW Front Panel, and check that the Arduino Mega is plugged in.
 
 ![](images/megaConfigure.png)
 
 3. Click on the COM option that is neither COM5 nor COM6.
-4. Plug the Arduino Uno back into the USB hub.
-5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show 4 COM options now.
+4. Plug the Arduino Uno back into the USB hub located on the back panel of the apparatus.
+5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show four COM options now.
 
 <div style="page-break-after: always;"></div>
 
@@ -75,7 +79,7 @@
 
 1. Ensure all valves are closed.
 2. Plug in the Apparatus to an outlet.
-3. Click on the "Run" arrow, located in the top left of the Front Panel. You should hear a click from the apparatus as the motors lock up for a second.
+3. Click on the "Run" arrow, located in the top left of the Front Panel. You should hear a click from the apparatus as the stepper motors lock up for a second.
 
 ![](images/run.png)
 
@@ -85,18 +89,19 @@
 
 ![](images/functions.png)
 
-#### Plenum Fan:
+#### <font color='blue'>Plenum Fan:</font>
 
-Enter 0-100 to control the fan's power.
+Enter 0-100 to control the fan's speed.
 
-#### Lights & Circulation Fans:
+#### <font color='green'>Lights & Circulation Fans:</font>
 
 Change between 0 or 1. 0 is off, 1 is on.
 
-#### Motors:
+#### <font color='red'>Motors:</font>
 
 Enter 0-100 to control the % the valves are open. 0 is closed, 100 is fully open.
 
 ### 6. Stopping the VI
 
 To stop the VI, click on the STOP button on the Front Panel.
+</div>
