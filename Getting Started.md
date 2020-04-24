@@ -1,9 +1,8 @@
-<div class='markdown-body' style="font-size:14px; font-family:Cambria;">
-# <font color='#75540F'>Getting Started</font>
+# Getting Started
 
 ***
 
-## <font color='#2FBF70'>Installation</font>
+## Installation
 
 - Install LabVIEW on your computer.  For instructions on this, go to [http://www.ni.com/tutorial/13413/en/](http://www.ni.com/tutorial/13413/en/).
 - Go to the GitHub Repository found at [https://github.com/TerryMcGinnis01/dcvZoningApparatusLabVIEW](https://github.com/TerryMcGinnis01/dcvZoningApparatusLabVIEW).  Here, click "Clone or download" and then click "Download ZIP".  Extract the Compressed Folder to a desired location. You can also look at the Wiki on the Repository as another resource for using this apparatus.
@@ -12,9 +11,7 @@
 
 ***
 
-<div style="page-break-after: always;"></div>
-
-## <font color='#2FBF70'>Using the Apparatus</font>
+## Using the Apparatus
 
 ### 1. Open the VI
 
@@ -38,8 +35,6 @@
 
 ![](images/error-201003-2.png)
 
-<div style="page-break-after: always;"></div>
-
 5. Click the appropriate channel, then click "OK". For Flow Meter 3, choose channel "ai3".
 
 ![](images/error-201003-3.png)
@@ -50,8 +45,6 @@
 ![](images/error-201003-4.png)
 
 8. Save the VI.
-
-<div style="page-break-after: always;"></div>
 
 ### 3. Configure the Arduinos (only needs to be done once per computer)
 
@@ -67,8 +60,6 @@
 4. Plug the Arduino Uno back into the USB hub located on the back panel of the apparatus.
 5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show four COM options now.
 
-<div style="page-break-after: always;"></div>
-
 6. Click on the COM option that was not previously shown.
 
 ![](images/unoConfigure.png)
@@ -83,25 +74,22 @@
 
 ![](images/run.png)
 
-<div style="page-break-after: always;"></div>
-
 ### 5. Try the Controls
 
 ![](images/functions.png)
 
-#### <font color='blue'>Plenum Fan:</font>
+#### Plenum Fan:
 
 Enter 0-100 to control the fan's speed.
 
-#### <font color='green'>Lights & Circulation Fans:</font>
+#### Lights & Circulation Fans:
 
 Change between 0 or 1. 0 is off, 1 is on.
 
-#### <font color='red'>Motors:</font>
+#### Motors:
 
 Enter 0-100 to control the % the valves are open. 0 is closed, 100 is fully open.
 
 ### 6. Stopping the VI
 
 To stop the VI, click on the STOP button on the Front Panel.
-</div>

@@ -1,9 +1,8 @@
-<div class='markdown-body' style="font-size:14px; font-family:Cambria;">
-# <font color='#75540F'>The Main VI</font>
+# The Main VI
 
 ![](images/everything.png)
 
-## <font color='#2FBF70'>About the VI:</font>
+## About the VI:
 
 Read the "Getting Started" page for information on installation, setup & procedure.
 
@@ -15,4 +14,3 @@ The main VI contains four simultaneously executed while loops, each performing a
 - Control of the plenum fan
 
 ![](images/singleVi.png)
-</div>
