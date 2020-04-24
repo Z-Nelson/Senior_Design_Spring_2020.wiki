@@ -29,9 +29,8 @@ One or both of the Arduinos are not configured. Steps to fix:
 
 The DAQ is not configured.  Steps to fix:
 
-1. Plug in the usb on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.
+1. Plug in the USB on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.
 2. Open the block diagram.
-
 3. Double click to the DAQ Assistant in the Airflow loop. The DAQ Assistant window will open.
 
 ![](images/error-201003-1.png)
