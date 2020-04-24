@@ -28,7 +28,7 @@
 
 ### 2. Configure the DAQ (only needs to be done once per computer)
 
-1. Plug in the USB on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device.  
+1. Plug in the USB on the apparatus to a port on the computer. Ensure that the DAQ, Arduino Mega and Arduino Uno are powered on. There are light indicators on each device that can be seen by looking at the devices on the back panel of the apparatus.
 2. Open the block diagram.
 3. Double click to the DAQ Assistant in the Airflow loop. The DAQ Assistant window will open.
 
@@ -55,8 +55,11 @@
 
 ### 3. Configure the Arduinos (only needs to be done once per computer)
 
-1. On the apparatus, unplug the Arduino Uno from the USB hub located on the back panel of the apparatus. Leave the Arduino Mega plugged in.
-2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click the "Refresh" option located under the COM options, and check that the Arduino Mega is plugged in.
+1. Unplug the USB going to the Arduino Uno from the 4-port USB hub located on the back panel of the apparatus. Leave the Arduino Mega plugged in.
+
+![](images/usbHub.png)
+
+2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click the "Refresh" option located under the COM options on the LabVIEW Front Panel, and check that the Arduino Mega is plugged in.
 
 ![](images/megaConfigure.png)
 

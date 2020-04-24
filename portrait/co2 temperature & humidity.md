@@ -19,10 +19,13 @@ LabVIEW checks the buffer for incoming bytes.  The first 2 bytes received determ
 
 ### Indicators (Sub-VI):
 
-A case structure for knowing which indicator to go to.
+A case structure for knowing which indicator to go to. Note the temperature cases convert from Celsius to Fahrenheit.
 
-![](images/co2subvi.png)
+![](images/co2subvi1.png)
 
+![](images/co2subvi2.png)
+
+![](images/co2subvi3.png)
 
 ## <font color='#2FBF70'>Example:</font>
 

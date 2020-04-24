@@ -5,7 +5,7 @@
 ## Installation
 
 - Install LabVIEW on your computer.  For instructions on this, go to [http://www.ni.com/tutorial/13413/en/](http://www.ni.com/tutorial/13413/en/).
-- Go to the GitHub Repository found at [https://github.com/TerryMcGinnis01/Senior_Design_Spring_2020](https://github.com/TerryMcGinnis01/Senior_Design_Spring_2020).  Here, click "Clone or download" and then click "Download ZIP".  Extract the Compressed Folder to a desired location. You can also look at the Wiki on the Repository as another resource for using this apparatus.
+- Go to the GitHub Repository found at [https://github.com/TerryMcGinnis01/dcvZoningApparatusLabVIEW](https://github.com/TerryMcGinnis01/dcvZoningApparatusLabVIEW).  Here, click "Clone or download" and then click "Download ZIP".  Extract the Compressed Folder to a desired location. You can also look at the Wiki on the Repository as another resource for using this apparatus.
 
 ![](images/repositoryZip.png)
 
