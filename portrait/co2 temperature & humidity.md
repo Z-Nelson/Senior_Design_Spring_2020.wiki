@@ -9,25 +9,13 @@
 ## <font color='#2FBF70'>How the Arduino Code Works:</font>
 
 The Arduino code scans through the 8 channels of the multiplexer and if there is data available to read from the sensor, it will read the data and write to the buffer 2 "identifier" bytes plus the data read.
-## <font color='#2FBF70'>How the vi Works:</font>
+## <font color='#2FBF70'>How the VI Works:</font>
 
 ![](images/co2.png)
 
 LabVIEW checks the buffer for incoming bytes.  The first 2 bytes received determine the indicator it will be shown in.  It displays each reading in a separate indicator.  The data is timestamped and appended to a plain text file.
 
 <div style="page-break-after: always;"></div>
-
-### Create New File (Sub-VI):
-
-This finds the path it is located in to create a path for a new text file. A new file is created at the start of each run, and automatically enumerated in the "data" folder.
-
-![](images/createDataFile.png)
-
-### Append File (Sub-VI):
-
-This will write any string data to a text file specified. In this case, the file named by the CreateNewFile.vi.
-
-![](images/appendDataFile.png)
 
 ### Indicators (Sub-VI):
 

@@ -55,13 +55,13 @@
 
 ### 3. Configure the Arduinos (only needs to be done once per computer)
 
-1. On the apparatus, unplug the Arduino Uno from the USB hub. Leave the Arduino Mega plugged in.
+1. On the apparatus, unplug the Arduino Uno from the USB hub located on the back panel of the apparatus. Leave the Arduino Mega plugged in.
 2. On the Front Panel, click the dropdown menu on the "VISA- Arduino Mega".  There should show 3 COM options. If not, click the "Refresh" option located under the COM options, and check that the Arduino Mega is plugged in.
 
 ![](images/megaConfigure.png)
 
 3. Click on the COM option that is neither COM5 nor COM6.
-4. Plug the Arduino Uno back into the USB hub.
+4. Plug the Arduino Uno back into the USB hub located on the back panel of the apparatus.
 5. On the Front Panel, click the dropdown menu on the "VISA- Arduino Uno". There should show four COM options now.
 
 <div style="page-break-after: always;"></div>

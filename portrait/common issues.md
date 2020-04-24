@@ -18,5 +18,5 @@ This is a timing error.  Data is still in the buffer when trying to acquire new 
 
 ## <font color='#2FBF70'>Motors not moving:</font>
 
-Check that the grounds are connected to the Arduino Mega.  If one is not, the motor will make a distinct buzzing noise while powered, and will be locked.
+Check that the grounds are connected to the Arduino Mega.  If one is not, a stepper motor will make a distinct buzzing noise while powered, and will be locked.
 </div>

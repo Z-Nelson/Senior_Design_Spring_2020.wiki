@@ -10,7 +10,7 @@
 
 ![](images/massFlowSensors.png)
 
-LabVIEW continuously reads 3 voltages from the airflow sensors.  Each voltage reading is passed through an equation to calculate the CFM.  The average of the most recent 5 CFM readings from each sensor are displayed. The sensors have a range of 0-10 CFM.
+LabVIEW continuously reads 3 voltages from the airflow sensors.  Each voltage reading is passed through a calibration equation (shown in "Formulas" below) to calculate the CFM.  The average of the most recent 5 CFM readings from each sensor are displayed. The sensors have a range of 0-10 CFM.
 
 <div style="page-break-after: always;"></div>
 
